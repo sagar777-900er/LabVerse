@@ -1,0 +1,113 @@
+[
+  {
+    "_id": "1779048025002",
+    "title": "1.1",
+    "thumbnail": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?w=800&auto=format&fit=crop",
+    "stateData": {
+      "bodies": [
+        {
+          "id": 415,
+          "x": 344,
+          "y": 184,
+          "angle": 301.0222499999853,
+          "velocity": {
+            "x": 0,
+            "y": 0
+          },
+          "angularVelocity": 0.049000000000006594,
+          "isStatic": false,
+          "label": "Polygon Body [Motor]",
+          "customParams": {
+            "shape": "polygon",
+            "sides": 3,
+            "radius": 39.47769929782087,
+            "color": "#14b8a6",
+            "restitution": 0.4,
+            "friction": 0.1
+          },
+          "color": "#14b8a6",
+          "mass": 2.024570013,
+          "density": 0.001,
+          "friction": 0.1,
+          "restitution": 0.4,
+          "frictionAir": 0.01,
+          "_hasMotor": true
+        },
+        {
+          "id": 417,
+          "x": 502,
+          "y": 486,
+          "angle": 0,
+          "velocity": {
+            "x": 0,
+            "y": 0
+          },
+          "angularVelocity": 0,
+          "isStatic": true,
+          "label": "Platform",
+          "customParams": null,
+          "color": "#334155",
+          "mass": null,
+          "density": null,
+          "friction": 1,
+          "restitution": 0,
+          "frictionAir": 0.01,
+          "_hasMotor": false
+        },
+        {
+          "id": 419,
+          "x": 786.292250243454,
+          "y": 662.094771674871,
+          "angle": 7.734051591634658,
+          "velocity": {
+            "x": 0,
+            "y": 0
+          },
+          "angularVelocity": 0,
+          "isStatic": false,
+          "label": "Circle Body",
+          "customParams": {
+            "shape": "circle",
+            "radius": 32.955018483743,
+            "color": "#6366f1",
+            "restitution": 0.5,
+            "friction": 0.1
+          },
+          "color": "#6366f1",
+          "mass": 3.3787260199999998,
+          "density": 0.001,
+          "friction": 0.1,
+          "restitution": 0.5,
+          "frictionAir": 0.01,
+          "_hasMotor": false
+        }
+      ],
+      "constraints": [
+        {
+          "bodyA_id": null,
+          "bodyB_id": 415,
+          "pointA": {
+            "x": 344,
+            "y": 184
+          },
+          "pointB": {
+            "x": 0,
+            "y": 0
+          },
+          "length": 0,
+          "stiffness": 1,
+          "damping": 0,
+          "render": {
+            "visible": true,
+            "lineWidth": 3,
+            "strokeStyle": "rgba(236, 72, 153, 0.8)",
+            "type": "pin",
+            "anchors": false
+          }
+        }
+      ]
+    },
+    "author": "GUEST_USER",
+    "createdAt": "2026-05-17T20:00:25.002Z"
+  }
+]
