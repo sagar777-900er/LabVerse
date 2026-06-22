@@ -1,7 +1,10 @@
-const Header = ({ onOpenLibrary, onOpenLobby, roomCode, participantCount, isConnected, onClearAll, onSaveWorkspace }) => {
+const Header = ({ onOpenLibrary, onOpenLobby, roomCode, participantCount, isConnected, onClearAll, onSaveWorkspace, onBack }) => {
   return (
     <header className="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-14 bg-[#050505]/80 backdrop-blur-md shadow-[inset_0px_1px_0px_rgba(255,255,255,0.05)] text-white">
       <div className="flex items-center gap-8">
+        <button onClick={onBack} className="w-8 h-8 flex items-center justify-center text-zinc-500 hover:bg-purple-500/10 hover:text-purple-300 transition-all rounded-sm" title="Back to Landing">
+          <span className="material-symbols-outlined text-lg">arrow_back</span>
+        </button>
         <div className="text-xl font-black tracking-tighter text-purple-500 drop-shadow-[0_0_8px_rgba(168,85,247,0.4)] font-space-grotesk">
           VIRTUAL_LAB
         </div>
